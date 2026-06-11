@@ -2,6 +2,9 @@
   "name": "my-docker-app",
   "version": "0.1.0",
   "private": true,
+   "pnpm": {
+    "onlyBuiltDependencies": ["sharp", "unrs-resolver"]
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -23,4 +26,7 @@
     "tailwindcss": "^4",
     "typescript": "^5"
   }
+  
+ 
+
 }
